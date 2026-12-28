@@ -6,6 +6,8 @@
 
 <img src="https://skillicons.dev/icons?i=go,py,fastapi,postgresql,docker,aws,azure,git,linux&perline=9" />
 
-**Learning:** Go · AWS · Azure DevOps · MCP
+**Learning:** Go · AWS · Azure DevOps · LLMs · Security
+
+**Soon:** Google Cloud, aiming for Associate Cloud Engineer and Professional Cloud Developer
 
 </div>
